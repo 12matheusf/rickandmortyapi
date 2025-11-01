@@ -1,0 +1,62 @@
+/* Estilos básicos */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* Fundo leve */
+}
+
+header {
+    background-color: #1a1a1a; /* Cor escura */
+    color: #4CAF50; /* Cor verde para destaque */
+    padding: 20px;
+    text-align: center;
+}
+
+/* Estilização do container principal para layout responsivo (e.g., Grid) */
+#personagens-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsividade */
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+/* Estilo do Card (Elemento obrigatório) */
+.personagem-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.personagem-card:hover {
+    transform: translateY(-5px);
+}
+
+.personagem-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card-info {
+    padding: 15px;
+}
+
+/* Estilos de status para descrição adicional */
+.alive {
+    color: green;
+    font-weight: bold;
+}
+.dead {
+    color: red;
+    font-weight: bold;
+}
+.unknown {
+    color: orange;
+    font-style: italic;
+}
